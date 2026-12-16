@@ -1,1 +1,1194 @@
-update 
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1426">
+
+<title>Sanchez Solutions | B2B Contractor Services & Business Proposals</title>
+
+<meta name="description" content="Sanchez Solutions provides professional B2B contractor services, capability statements, business proposals and commercial project support.">
+
+<meta name="keywords" content="Sanchez Solutions, B2B contractor, contractor services, capability statements, business proposals, commercial contracting, subcontracting, procurement">
+
+<meta property="og:title" content="Sanchez Solutions | Professional B2B Contractor Services">
+<meta property="og:description" content="Professional contractor solutions, business proposals and capability statements for commercial opportunities.">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+  --navy: #0b1426;
+  --navy2: #142440;
+  --blue: #1d4ed8;
+  --gold: #d6a84b;
+  --gold-light: #f4d48a;
+  --white: #ffffff;
+  --light: #f5f7fa;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --dark: #172033;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  background: var(--light);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: min(1150px, 90%);
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: var(--navy);
+  color: white;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.navbar {
+  min-height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  color: white;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: var(--gold-light);
+}
+
+.nav-cta {
+  background: var(--gold);
+  color: var(--navy) !important;
+  padding: 11px 17px;
+  border-radius: 6px;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    linear-gradient(rgba(5,15,35,.88),rgba(5,15,35,.93)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85")
+    center/cover;
+  color: white;
+  padding: 120px 20px;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero-label {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid rgba(214,168,75,.5);
+  color: var(--gold-light);
+  background: rgba(214,168,75,.1);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(40px,6vw,67px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin-top: 27px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  max-width: 730px;
+  font-size: 18px;
+  color: #dbe3f0;
+  margin-top: 25px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 24px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-outline {
+  color: white;
+  border: 1px solid rgba(255,255,255,.5);
+}
+
+/* TRUST BAR */
+
+.trustbar {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 25px 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.trust-item strong {
+  display: block;
+  font-size: 15px;
+  color: var(--navy);
+}
+
+.trust-item span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 85px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 48px;
+}
+
+.section-label {
+  color: #a77920;
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px,4vw,42px);
+  line-height: 1.2;
+  margin-top: 13px;
+  color: var(--navy);
+  letter-spacing: -1px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 15px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin: 15px 0 20px;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.about-image {
+  min-height: 390px;
+  border-radius: 16px;
+  background:
+    linear-gradient(rgba(11,20,38,.15),rgba(11,20,38,.2)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85")
+    center/cover;
+}
+
+.check-list {
+  list-style: none;
+  margin-top: 23px;
+}
+
+.check-list li {
+  margin-bottom: 12px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.check-list li::before {
+  content: "✓";
+  color: #b1842e;
+  font-weight: 900;
+  margin-right: 12px;
+}
+
+/* SERVICES */
+
+.services-section {
+  background: white;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 23px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: .25s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 15px 30px rgba(15,23,42,.07);
+}
+
+.service-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #fdf6e7;
+  color: #a77920;
+  border-radius: 12px;
+  font-size: 26px;
+}
+
+.service-card h3 {
+  font-size: 19px;
+  margin: 20px 0 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.service-card a {
+  display: inline-block;
+  color: #a77920;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* CAPABILITY STATEMENT */
+
+.capability-section {
+  background: var(--navy);
+  color: white;
+}
+
+.capability-section .section-heading h2 {
+  color: white;
+}
+
+.capability-section .section-heading p {
+  color: #b9c5d7;
+}
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.capability-card {
+  background: var(--navy2);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 14px;
+  padding: 32px;
+}
+
+.capability-card h3 {
+  color: var(--gold-light);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.capability-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.capability-card ul {
+  margin: 20px 0 0 20px;
+  color: #dbe3f0;
+  font-size: 14px;
+}
+
+.capability-card li {
+  margin-bottom: 10px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.process-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.process-number {
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--gold);
+}
+
+.process-card h3 {
+  font-size: 17px;
+  margin: 12px 0;
+}
+
+.process-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* INDUSTRIES */
+
+.industries {
+  background: #edf2f8;
+}
+
+.industry-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+
+.industry {
+  background: white;
+  padding: 23px 15px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  border: 1px solid var(--border);
+}
+
+/* CTA */
+
+.cta-section {
+  background:
+    linear-gradient(rgba(10,22,44,.92),rgba(10,22,44,.94)),
+    url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+  color: white;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-size: clamp(30px,4vw,43px);
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.2;
+}
+
+.cta-section p {
+  color: #cbd5e1;
+  max-width: 650px;
+  margin: 18px auto 0;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+}
+
+.contact-info h2 {
+  font-size: 33px;
+  margin-bottom: 18px;
+}
+
+.contact-info p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.contact-box {
+  background: var(--light);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.contact-box label {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.contact-box input,
+.contact-box select,
+.contact-box textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 17px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+  background: white;
+}
+
+.contact-box textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 15px;
+  background: var(--navy);
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-box button:hover {
+  background: #1d4ed8;
+}
+
+/* FOOTER */
+
+footer {
+  background: #080f1d;
+  color: #cbd5e1;
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+}
+
+footer h3 {
+  color: white;
+  margin-bottom: 17px;
+}
+
+footer p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.1);
+  margin-top: 40px;
+  padding-top: 22px;
+  text-align: center;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .services-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .industry-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-grid,
+  .capability-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:600px) {
+  .navbar {
+    flex-direction: column;
+    padding: 18px 0;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 13px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 80px 15px;
+  }
+
+  .trust-grid,
+  .services-grid,
+  .process-grid,
+  .industry-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .about-image {
+    min-height: 260px;
+  }
+
+  .buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+<a href="#" class="logo">
+SANCHEZ <span>SOLUTIONS.</span>
+</a>
+
+<nav class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#industries">Industries</a>
+<a href="#contact" class="nav-cta">Request Proposal</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container hero-content">
+
+<span class="hero-label">
+Professional B2B Contractor Solutions
+</span>
+
+<h1>
+Building Business Relationships.
+<br>
+Delivering <span>Professional Solutions.</span>
+</h1>
+
+<p>
+Sanchez Solutions supports businesses, commercial organizations
+and contracting opportunities through professional business
+proposals, contractor capability statements and project-focused
+solutions.
+</p>
+
+<div class="buttons">
+<a href="#contact" class="btn btn-gold">
+Request a Business Proposal →
+</a>
+
+<a href="#capabilities" class="btn btn-outline">
+Explore Our Capabilities
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- TRUST BAR -->
+
+<section class="trustbar">
+<div class="container trust-grid">
+
+<div class="trust-item">
+<strong>Professional Approach</strong>
+<span>Business-focused solutions</span>
+</div>
+
+<div class="trust-item">
+<strong>B2B Opportunities</strong>
+<span>Commercial relationship development</span>
+</div>
+
+<div class="trust-item">
+<strong>Proposal Support</strong>
+<span>Clear and organized documentation</span>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+<div class="container about-grid">
+
+<div class="about-content">
+
+<span class="section-label">Who We Are</span>
+
+<h2>
+Professional Solutions for Commercial Opportunities
+</h2>
+
+<p>
+Sanchez Solutions is focused on helping businesses establish
+professional relationships, communicate their capabilities
+and pursue commercial contracting opportunities.
+</p>
+
+<p>
+Our approach emphasizes clear communication, organized
+documentation, business development and professional
+presentation.
+</p>
+
+<p>
+Whether preparing for a procurement opportunity, developing
+a business proposal or presenting contractor capabilities,
+we aim to make the process professional and straightforward.
+</p>
+
+<ul class="check-list">
+<li>Professional business documentation</li>
+<li>Contractor capability presentation</li>
+<li>B2B proposal development</li>
+<li>Commercial opportunity support</li>
+</ul>
+
+</div>
+
+<div class="about-image"></div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section services-section" id="services">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">Our Services</span>
+<h2>Business & Contractor Solutions</h2>
+<p>
+Explore professional services designed to support
+business development and commercial opportunities.
+</p>
+</div>
+
+<div class="services-grid">
+
+<article class="service-card">
+<div class="service-icon">📄</div>
+<h3>Capability Statements</h3>
+<p>
+Professional contractor capability documents that
+communicate company information, services, core
+competencies and business strengths.
+</p>
+<a href="#contact">Request Information →</a>
+</article>
+
+<article class="service-card">
+<div class="service-icon">📊</div>
+<h3>Business Proposals</h3>
+<p>
+Organized B2B proposals designed to communicate
+project scope, service offerings, proposed solutions
+and business value.
+</p>
+<a href="#contact">Discuss a Proposal →</a>
+</article>
+
+<article class="service-card">
+<div class="service-icon">🏗️</div>
+<h3>Contractor Solutions</h3>
+<p>
+Professional support for commercial contractor
+opportunities, subcontracting discussions and
+business-to-business relationships.
+</p>
+<a href="#contact">Explore Opportunities →</a>
+</article>
+
+<article class="service-card">
+<div class="service-icon">🤝</div>
+<h3>B2B Partnerships</h3>
+<p>
+Support for developing professional business
+relationships and exploring opportunities
+with organizations and commercial partners.
+</p>
+<a href="#contact">Start a Conversation →</a>
+</article>
+
+<article class="service-card">
+<div class="service-icon">📋</div>
+<h3>Procurement Documentation</h3>
+<p>
+Business documentation support for presenting
+company qualifications and organizing information
+for procurement opportunities.
+</p>
+<a href="#contact">Learn More →</a>
+</article>
+
+<article class="service-card">
+<div class="service-icon">💼</div>
+<h3>Corporate Presentation</h3>
+<p>
+Professional company profiles and business
+presentations that help communicate services,
+experience and organizational capabilities.
+</p>
+<a href="#contact">Request Details →</a>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- CAPABILITIES -->
+
+<section class="section capability-section" id="capabilities">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">Company Capabilities</span>
+<h2>Presenting Business Capabilities with Confidence</h2>
+<p>
+A clear capability statement helps prospective clients,
+procurement teams and commercial partners understand
+what your organization offers.
+</p>
+</div>
+
+<div class="capability-grid">
+
+<div class="capability-card">
+<h3>Core Competencies</h3>
+<p>
+Clearly communicate the services, expertise and
+business activities your organization can provide.
+</p>
+
+<ul>
+<li>Business service descriptions</li>
+<li>Contractor service categories</li>
+<li>Project support capabilities</li>
+<li>Commercial service offerings</li>
+<li>Business development strengths</li>
+</ul>
+</div>
+
+<div class="capability-card">
+<h3>Corporate Information</h3>
+<p>
+Present important company details in a structured
+and professional format.
+</p>
+
+<ul>
+<li>Company overview</li>
+<li>Business contact information</li>
+<li>Relevant qualifications</li>
+<li>Insurance and licensing information, where applicable</li>
+<li>Past performance and references, where available</li>
+</ul>
+</div>
+
+<div class="capability-card">
+<h3>Proposal Development</h3>
+<p>
+Organize business information into clear and
+professional proposal documents.
+</p>
+
+<ul>
+<li>Project understanding</li>
+<li>Scope of services</li>
+<li>Proposed approach</li>
+<li>Deliverables and timelines</li>
+<li>Commercial considerations</li>
+</ul>
+</div>
+
+<div class="capability-card">
+<h3>Business Relationships</h3>
+<p>
+Support communication with potential clients,
+partners and commercial organizations.
+</p>
+
+<ul>
+<li>B2B introductions</li>
+<li>Subcontracting opportunities</li>
+<li>Commercial discussions</li>
+<li>Business partnership development</li>
+<li>Professional communication</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">How We Work</span>
+<h2>A Straightforward Business Process</h2>
+<p>
+Our process focuses on understanding requirements
+and organizing the information needed to move forward.
+</p>
+</div>
+
+<div class="process-grid">
+
+<div class="process-card">
+<div class="process-number">01</div>
+<h3>Initial Discussion</h3>
+<p>
+Understand your organization, business objectives
+and the opportunity you want to pursue.
+</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">02</div>
+<h3>Requirements</h3>
+<p>
+Identify project expectations, service requirements
+and relevant business information.
+</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">03</div>
+<h3>Proposal Preparation</h3>
+<p>
+Organize the appropriate business information
+and develop a professional presentation.
+</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">04</div>
+<h3>Next Steps</h3>
+<p>
+Review the proposed approach and discuss
+potential business opportunities.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="section industries" id="industries">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">Business Markets</span>
+<h2>Industries & Commercial Opportunities</h2>
+<p>
+We welcome inquiries from organizations across
+different commercial and industrial sectors.
+</p>
+</div>
+
+<div class="industry-grid">
+
+<div class="industry">🏗️ Construction</div>
+<div class="industry">🏭 Industrial Services</div>
+<div class="industry">🚚 Logistics & Transportation</div>
+<div class="industry">🏢 Commercial Operations</div>
+<div class="industry">⚙️ Maintenance Services</div>
+<div class="industry">📦 Procurement</div>
+<div class="industry">🏬 Property Management</div>
+<div class="industry">🤝 Business Partnerships</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section">
+<div class="container">
+
+<h2>
+Looking for a Professional Contractor or Business Partner?
+</h2>
+
+<p>
+Let's discuss your requirements, commercial opportunity
+or business proposal.
+</p>
+
+<div class="buttons" style="justify-content:center">
+<a href="#contact" class="btn btn-gold">
+Contact Sanchez Solutions →
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+<div class="container contact-grid">
+
+<div class="contact-info">
+
+<span class="section-label">Get In Touch</span>
+
+<h2>
+Let's Discuss Your Next Business Opportunity.
+</h2>
+
+<p>
+Whether you are looking for contractor services,
+a business proposal, capability information or
+a potential commercial partnership, we welcome
+your inquiry.
+</p>
+
+<p>
+Use the contact form to describe your requirements
+and our team can follow up using the contact
+information you provide.
+</p>
+
+<div class="contact-box">
+<strong>Business Inquiries</strong>
+<p>
+Contracting opportunities<br>
+B2B partnerships<br>
+Capability statements<br>
+Commercial proposals
+</p>
+</div>
+
+</div>
+
+<div class="contact-box">
+
+<form action="mailto:YOUR_EMAIL@example.com"
+method="post"
+enctype="text/plain">
+
+<label for="name">Full Name</label>
+<input type="text" id="name" name="Name"
+placeholder="Your full name" required>
+
+<label for="company">Company / Organization</label>
+<input type="text" id="company" name="Company"
+placeholder="Your company name">
+
+<label for="email">Business Email</label>
+<input type="email" id="email" name="Email"
+placeholder="you@company.com" required>
+
+<label for="service">Inquiry Type</label>
+<select id="service" name="Inquiry Type" required>
+<option value="">Select an inquiry</option>
+<option>Contractor Services</option>
+<option>Capability Statement</option>
+<option>Business Proposal</option>
+<option>B2B Partnership</option>
+<option>Procurement Opportunity</option>
+<option>Other Business Inquiry</option>
+</select>
+
+<label for="message">Tell Us About Your Project</label>
+<textarea id="message" name="Message"
+placeholder="Describe your business requirements..."
+required></textarea>
+
+<button type="submit">
+Submit Business Inquiry →
+</button>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<a href="#" class="logo">
+SANCHEZ <span>SOLUTIONS.</span>
+</a>
+
+<p style="margin-top:18px">
+Professional B2B contractor solutions,
+business proposals and capability
+statement support.
+</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="#about">About Us</a>
+<a href="#services">Our Services</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#industries">Industries</a>
+</div>
+</div>
+
+<div>
+<h3>Business Inquiries</h3>
+<div class="footer-links">
+<a href="#contact">Contact Us</a>
+<a href="#contact">Request a Proposal</a>
+<a href="#contact">Partnership Opportunities</a>
+</div>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© <span id="year"></span> Sanchez Solutions.
+All rights reserved.
+</div>
+
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
